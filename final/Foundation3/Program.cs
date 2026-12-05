@@ -19,25 +19,27 @@ class Program
 
         List<Event> events = new List<Event>(){event1,event2,event3};
 
-        foreach (Event _event_ in events)
+        Console.WriteLine("Short Description:");
+        foreach (Event ev in events)
         {
-            _event_.ShortDisplay();
+            ev.ShortDisplay();
         }
         Console.Write("Press enter to continue...");
         Console.ReadLine();
-        Console.Clear();
+        
 
-        foreach (Event _event_ in events)
+        Console.WriteLine("Standard Details:");
+        foreach (Event ev in events)
         {
-            _event_.BasicDisplay();
+            ev.BasicDisplay();
         }
         Console.Write("Press enter to continue...");
         Console.ReadLine();
-        Console.Clear();
 
-        foreach (Event _event_ in events)
+        Console.WriteLine("Full Details:");
+        foreach (Event ev in events)
         {
-            _event_.FullDisplay();
+            ev.FullDisplay();
         }
 
     }
